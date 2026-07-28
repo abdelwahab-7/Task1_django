@@ -3,7 +3,7 @@
 
 1. Build the image:
    `docker build -t todo-api .`
-2. Run the container (this names it 'todo-app'):
+2. Run the container:
    `docker run --name todo-app -p 8000:8000 todo-api`
 
 ## Database Setup
