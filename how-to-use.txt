@@ -1,0 +1,30 @@
+POST http://127.0.0.1:8000/api/login/, http://127.0.0.1:8000/api/register/ => expects a username, passoword key value in json formate.
+
+ex:
+{
+  "username" : "EngMostafa",
+  "password": "1234"
+}
+
+POST http://127.0.0.1:8000/api/tasks/ => expects ["title","description","status","due_date","priority"] in key value json formate.
+
+ex:
+{
+    "title": "Submit task 1 to Eng. Mostafa",
+    "description": "Task 1 Emplemented Successfully",
+    "due_date": "2026-09-27",
+    "status": "pending",
+    "priority": "Medium"
+}
+
+
+GET http://127.0.0.1:8000/api/tasks/ => returns ["id", "user", "title","description","status","due_date","priority"], with a twist from me, where it returns the tasks sorted by the "due date" and "priority" for the logged in user.
+
+PUT, PATCH, DELETE http://127.0.0.1:8000/api/tasks/<task id>/ => here you can update existing attribute for the logged in user, or add new one while keeping other attributes the same using PATCH and you can also delete using the DELETE method.
+
+
+ex: PATCH method:
+{
+    "status": "completed"
+}
+
